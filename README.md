@@ -35,7 +35,6 @@
 
 ---
 <div align="center">
-   <img align="right" width="160" src="https://i.pinimg.com/originals/80/7b/5c/807b5c4b02e765bb4930b7c66662ef4b.gif" alt="meow" />
   <a href="https://skillicons.dev">
     <img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,express,nestjs,nodejs,tailwind,mongodb,mysql,git,github,postman&perline=7" />
   </a>
